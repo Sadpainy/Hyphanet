@@ -22,7 +22,7 @@ Hyphanet for Android is an independent, unofficial Android port of the Hyphanet 
 ## Requirements
 
 - Android 10 (API 29) or later.
-- arm64-v8a, armeabi-v7a or x86_64.
+- arm64-v8a, armeabi-v7a or x86_64, x86.
 - Around 150 MB RAM for node and plugins (max heap 512 MB).
 - Disable battery optimization for reliable background operation.
 
@@ -31,16 +31,6 @@ Hyphanet for Android is an independent, unofficial Android port of the Hyphanet 
 https://github.com/Sadpainy/Hyphanet/releases
 
 Latest release: 4.07 (versionCode 1618).
-
-## Architecture
-
-- `:node` — foreground service running fred NodeStarter, bundled plugins, FMS and FLIP.
-- `:guard` — supervisor process bound via Binder with restart backoff.
-- `Bus` — exported and protected broadcast visibility classes.
-- `PermissionManager` — declared/requested/granted audit and UID checks.
-- `SafetyCentreManager` — security checks and scoring.
-- `FredPluginLoader` — explicit plugin loading and PluginManager registration.
-- `FmsManager` / `FlipManager` / `FlipGateway` — native service supervision and browser IRC gateway.
 
 ## License
 
