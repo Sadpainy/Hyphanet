@@ -1,5 +1,4 @@
-# Android Freenet
-**The first person to successfully run Freenet on Android. If you like it, please give it a star, thanks!**
+# Unofficial
 
 # Overview
 
