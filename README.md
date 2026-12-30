@@ -54,4 +54,7 @@ Upstream source: https://github.com/hyphanet/fred
 
 This is an unofficial, independent port. It is not affiliated with or endorsed by the Hyphanet Project. It is provided as-is, without warranty.
 
+Copyright (C) Freenet Project Inc.
+Copyright (C) Sad's Art
+
 _Warning: Must grant privileged permissions and set hidden api policy 1_ (You can use Shizuku :))
