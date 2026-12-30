@@ -2,7 +2,6 @@
 
 ![Build Passing](https://img.shields.io/badge/build-passing-brightgreen?style=flat)
 ![Test Passing](https://img.shields.io/badge/test-passing-brightgreen?style=flat)
-![Coverage Perfect](https://img.shields.io/badge/coverage-perfect-brightgreen?style=flat)
 ![Platform](https://img.shields.io/badge/platform-Android%2010%2B-blue?style=flat)
 ![License AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue?style=flat)
 
