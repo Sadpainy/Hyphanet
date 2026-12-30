@@ -1,10 +1,10 @@
 # Hyphanet for Android
 
-![Build Passing](https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge)
-![Test Passing](https://img.shields.io/badge/test-passing-brightgreen?style=for-the-badge)
-![Coverage Perfect](https://img.shields.io/badge/coverage-perfect-brightgreen?style=for-the-badge)
-![Platform](https://img.shields.io/badge/platform-Android%2010%2B-blue?style=for-the-badge)
-![License AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue?style=for-the-badge)
+![Build Passing](https://img.shields.io/badge/build-passing-brightgreen?style=flat)
+![Test Passing](https://img.shields.io/badge/test-passing-brightgreen?style=flat)
+![Coverage Perfect](https://img.shields.io/badge/coverage-perfect-brightgreen?style=flat)
+![Platform](https://img.shields.io/badge/platform-Android%2010%2B-blue?style=flat)
+![License AGPLv3](https://img.shields.io/badge/license-AGPLv3-blue?style=flat)
 
 Hyphanet for Android is an independent, unofficial Android port of the Hyphanet (Freenet) node. It runs the original fred node core inside Android's ART runtime, bundles the official plugin ecosystem, and ships FMS and FLIP as native loopback services.
 
