@@ -46,5 +46,3 @@ This is an unofficial, independent port. It is not affiliated with or endorsed b
 
 - **Copyright (C) Freenet Project Inc.**
 - **Copyright (C) Sad's Art**
-
-_Warning: Must grant privileged permissions and set hidden api policy 1_ (You can use Shizuku :))
