@@ -29,7 +29,7 @@ Hyphanet for Android is an independent, unofficial Android port of the Hyphanet 
 
 https://github.com/Sadpainy/Hyphanet/releases
 
-Latest release: 4.07 (versionCode 1618).
+Latest release: 4.09 (versionCode 1620).
 
 ## License
 
